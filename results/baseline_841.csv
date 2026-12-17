@@ -1,0 +1,2 @@
+sample,algorithm,match,mismatch,gap,score,precision,recall,f1
+L001S0005_841,Smith-Waterman,2,-1,-2,1930,0.9989969909729187,0.9989969909729187,0.9989969909729187

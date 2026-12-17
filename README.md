@@ -108,10 +108,4 @@ Generated results are saved in the `results/` directory.
 
 The simulated sequence data are based on the Rosenberg Lab Pairwise Alignment Simulations Dataset.
 
-**Reference:**
-
-Rosenberg, M. S. (2005). Evolutionary distance estimation and fidelity of pair wise sequence alignment. *BMC Bioinformatics*, 6, 102.
-
-https://doi.org/10.1186/1471-2105-6-102
-
 Dataset source: https://www.rosenberglab.net/data.html
